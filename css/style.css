@@ -1,0 +1,21 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Garante que o alerta fique visível quando o Bootstrap remover a classe d-none */
+.alert {
+    display: block;
+}
+
+/* Define uma cor padrão para a barra de progresso antes do JS injetar as cores */
+.progress-bar {
+    background-color: #0d6efd;
+    transition: width 0.4s ease, background-color 0.3s ease; /* Deixa o movimento da barra suave */
+}
+
+/* Evita que o display fique invisível se a opacidade falhar */
+#valor-pressao {
+    transition: opacity 0.2s ease;
+}
